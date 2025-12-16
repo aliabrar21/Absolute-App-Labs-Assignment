@@ -7,8 +7,8 @@ This is a **Role-Based Task Management System** built using **React**. The appli
 
 ---
 ## Github and live URLs
-- GitHub : https://github.com/Sravanikonapalli/absolute-app-labs-task.git
-- Frontend : https://absolute-app-labs-task.vercel.app/
+- GitHub : https://github.com/aliabrar21/Absolute-App-Labs-Assignment
+- Frontend : https://absolute-app-labs-assignment.vercel.app/
 
 ----
 ##  Features
